@@ -46,8 +46,8 @@ albumentations>=2.0.8
 imgaug>=0.4.0
 
 # MLOps & Monitoring
-mlflow>=3.17.2
-wandb>=0.31.0
+mlflow>=3.18.0
+wandb>=0.31.2
 prometheus-client>=0.26.0
 
 # Web Frameworks & APIs
