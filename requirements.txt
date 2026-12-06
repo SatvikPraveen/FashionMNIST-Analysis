@@ -47,7 +47,7 @@ imgaug>=0.4.0
 
 # MLOps & Monitoring
 mlflow>=3.18.0
-wandb>=0.31.2
+wandb>=0.31.3
 prometheus-client>=0.26.0
 
 # Web Frameworks & APIs
@@ -58,7 +58,7 @@ python-multipart>=0.0.32
 
 # Dashboard & Visualization
 streamlit>=1.65.0
-gradio>=6.32.0
+gradio>=6.33.0
 
 # Testing
 pytest>=9.2.0
