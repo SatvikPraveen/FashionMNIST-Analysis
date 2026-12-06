@@ -51,16 +51,16 @@ wandb>=0.31.2
 prometheus-client>=0.26.0
 
 # Web Frameworks & APIs
-fastapi>=0.162.0
+fastapi>=0.162.5
 uvicorn[standard]>=0.54.0
-pydantic>=2.14.1
+pydantic>=2.14.4
 python-multipart>=0.0.32
 
 # Dashboard & Visualization
 streamlit>=1.65.0
-gradio>=6.31.0
+gradio>=6.32.0
 
 # Testing
 pytest>=9.2.0
 pytest-cov>=7.1.0
-httpx>=0.28.1         # FastAPI TestClient (tests/test_api.py)
+httpx>=0.29.0         # FastAPI TestClient (tests/test_api.py)
