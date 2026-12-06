@@ -8,14 +8,14 @@
 #   pip install -r cluster/requirements-cluster.txt
 numpy>=2.2.6
 pandas>=2.3.3
-pyyaml>=6.0.3
+pyyaml>=6.0.4
 scikit-learn>=1.7.2
 matplotlib>=3.10.9
 seaborn>=0.13.2
 tqdm>=4.70.1
 pillow>=12.3.0
-timm>=1.0.30
-opencv-python-headless>=5.0.0.93   # explainability / test imports
+timm>=1.0.31
+opencv-python-headless>=5.1.0.95   # explainability / test imports
 # optional experiment mirrors
 # mlflow>=2.0.0
 # wandb>=0.14.0
