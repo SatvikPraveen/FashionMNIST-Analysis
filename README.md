@@ -496,3 +496,7 @@ is in this [blog post](https://medium.com/@meetdheerajreddy/fashion-mnist-analys
 ## License
 
 MIT. See [LICENSE](LICENSE).
+
+---
+
+If this was useful, a star helps others find it.
